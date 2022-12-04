@@ -1,1 +1,1 @@
-Welcome to the berkeley-grouphouse wiki!
+Welcome to the grouphouse-chapter wiki!
